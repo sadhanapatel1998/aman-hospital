@@ -73,7 +73,7 @@
 
                                     <li class="nav-item">
                                         <a href="about-us.php" class="nav-link">
-                                            About Us
+                                            About
                                         </a>
                                     </li>
 
@@ -154,7 +154,7 @@
                                         <a href="image-gallery.php" class="nav-link">Image Gallery</a>
                                     </li>
                                     <li class="nav-item">
-                                        <a href="contact-us.php" class="nav-link">Contact Us</a>
+                                        <a href="contact-us.php" class="nav-link">Contact</a>
                                     </li>
                                     <li class="nav-item d-lg-none">
                                         <a href="contact-us.php" class="nav-link btn style1">Book Appointment</a>
